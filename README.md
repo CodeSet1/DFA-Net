@@ -75,11 +75,20 @@ We thank the following article and the authors  for their open-source codes.
 }
 
 @article{DiffLL,
-author = {Jiang, Hai and Luo, Ao and Fan, Haoqiang and Han, Songchen and Liu, Shuaicheng},
-title = {Low-Light Image Enhancement with Wavelet-Based Diffusion Models},
-year = {2023},
-journal = {ACM Trans. Graph.},
-articleno = {238},
-numpages = {14}
+	author = {Jiang, Hai and Luo, Ao and Fan, Haoqiang and Han, Songchen and Liu, Shuaicheng},
+	title = {Low-Light Image Enhancement with Wavelet-Based Diffusion Models},
+	year = {2023},
+	journal = {ACM Trans. Graph.},
+	articleno = {238},
+	numpages = {14}
+}
+
+@inproceedings{FEDD-Net,
+  title={FEDD-Net: A Frequency Diagonal Feature Enhanced Dual-Branch Diffusion Network for Low-Light Image Enhancement},
+  author={Li, Wengai and Xiao, Zhaolin and Su, Haonan and Guo, Qifeng},
+  booktitle={ICASSP 2026-2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={8757--8761},
+  year={2026},
+  organization={IEEE}
 }
 ```
