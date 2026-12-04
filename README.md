@@ -1,5 +1,5 @@
 # DFA-Net: An Efficient Diffusion With Directional Frequency Feature Augmentation for Low-Light Image Enhancement
-This is the official code for **DFA-Net: An efficient diffusion with frequency directional feature augmentation for low-light image enhancement**.
+This is the official code for **DFA-Net: An Efficient Diffusion With Directional Frequency Feature Augmentation for Low-Light Image Enhancement**.
 
 ## Pipeline
 ![](./Figures/Fig3.png)
