@@ -3,6 +3,8 @@ This is the official code for **DFA-Net: An efficient diffusion with frequency d
 
 ## Pipeline
 ![](./Figures/Fig3.png)
+![](./Figures/Fig1.png)
+![](./Figures/Fig2.png)
 
 ## Abstract
 Existing diffusion-based low-light image enhancement (LLIE) methods have achieved remarkable restoration quality at the cost of substantial computational complexity, limiting their practical deployment. To address this challenge, we propose an efficient Diffusion-based Frequency Augmentation Network (DFA-Net), which exploits the compact representation of image structures in the frequency domain for efficient restoration. Our key insight reveals that directional frequency features are pivotal for accurate texture restoration in LLIE. Capitalizing on this, we propose a novel Mamba-based Directional Frequency Augmentation (MDFA) module that efficiently enhances frequency features while significantly reducing both computational complexity and parameter count. We then propose a frequency diffusion refinement to suppress amplified noise while preserving fine-grained details. Unlike existing diffusion-based solutions, we suggest dynamically balancing contrast correction and artifact suppression through an adaptive interaction between high- and low-frequency components, i.e., adaptive cross-frequency guidance. Extensive experiments demonstrate that DFA-Net achieves state-of-the-art performance on public benchmarks with a minimal parameter footprint—utilizing only 9.25% of the parameters and 12.70% inference time compared to DiffLL. The practical utility of DFA-Net is further validated through a low-light face detection application.
